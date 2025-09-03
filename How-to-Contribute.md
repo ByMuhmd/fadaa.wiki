@@ -5,7 +5,7 @@ Thank you for your interest in contributing to FADA'! We welcome all contributio
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally
    ```bash
-   git clone https://github.com/your-username/fadaa.git
+   git clone https://github.com/unshreif/fadaa.git
    cd fadaa
    ```
 3. **Set up the development environment** as described in the [Installation Guide](Installation-Guide.md)
